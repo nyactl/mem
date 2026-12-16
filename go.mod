@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/AlexanderGrooff/mermaid-ascii v0.0.0-20261019220251-5a9df1560871
 	github.com/charmbracelet/glamour v1.0.0
-	github.com/mattn/go-runewidth v0.0.31
+	github.com/mattn/go-runewidth v0.0.33
 	github.com/spf13/cobra v1.10.2
 	github.com/zalando/go-keyring v0.2.8
 	golang.org/x/term v0.43.0
